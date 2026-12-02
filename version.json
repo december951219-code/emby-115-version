@@ -2,5 +2,6 @@
   "min_version": "1.0.0",
   "latest_version": "1.0.0",
   "notice": "当前版本已停止支持，请拉取最新镜像 december1128/emby-115-proxy:latest 后继续使用",
-  "sig": "8dTQWBrT4sxxPnphf5h-Bv9PKtXiBgXXFjNmNSvC45J0C9ntetph2VWbS_G3_-9cqmZ-4jAH_-ZaofM4vPLJBA"
+  "telemetry_url": "https://ping.december1219.cn:1022/api/telemetry/ping",
+  "sig": "DAgwiEz11PvdVd4ipJ2p1PDLJcM7L5V5Llo_D0_hxRcvNBawGER0fYxQ3c8-TlRDY1iOGz8kQyYkY8nxObrsBw"
 }
